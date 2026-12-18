@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+ad_bot_state.json
+.env
